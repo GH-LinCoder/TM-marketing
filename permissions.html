@@ -10,8 +10,7 @@
   <meta name="description"
         content="Create, build and manage independent organisations on your own sovereign instance of the Organisation Operating System.">
 
-  <!-- Uncomment while in draft -->
-  <!-- <meta name="robots" content="noindex"> -->
+
 
   <link rel="canonical" href="https://gh-lincoder.github.io/TM-marketing/permissions.html">
 
@@ -118,11 +117,22 @@
     <p>
 Anyone who is signed-up and logged-in has permissions to do some things and not others. If a visitor tries to do something, or even see something without permission, they will get a messsage asking them to login or request permission.
 This permission system called 'is permitted' looks up a table to see if this person has permissin to do this action on this resource. 
+</p>
+<p>
 However sometimes a user clicks an answer to a survey or goes into a task where you have decided something happens as an automated process. This process may be something that the person does not have permission to do.
 In this case a separate system called 'judgement' is used. What happens is that the system collects information about what the user has clicked and what is open on the screen and sends this bunch of data to the judge.
 The judge then checks if that data tallies with what is known about this user. Has this user been assigned to the task or survey that the collected data claims.
-If there is a discrepancy the action is refused. This makes it much harder for a hacker to try to do something wrong. 
+If there is a discrepancy the action is refused. This makes it harder for a user to hack the system to do something that isn't permitted. 
 </p>
+<p>
+Technically the permission system is called by the database row level security. It calls a function which runs on the databse server. That function reads tables of the databse to determine f the current user has permission to do the required action on the current table row. 
+If an automated process is trying to do something that the user does not have permission to do, a separate permission system is enacted called the judgement system.  
+The judgement system checks if the user has been assigned to the task or survey that the automated process is trying to do. 
+This is checking that it is plausible that the current user could have been assigned to a task or survey that is allowed to carry out this action.
+If there is a discrepancy the action is refused.
+
+</p>
+
 <p>
     Those are the two systems. The remaining half a system is that every resource has its own security rating. To be able to updte a resource it isn't sufficient to have permission, you also have to have a trust rating that exceeds the security rating of the resource.
     Every person has a trust rating.
