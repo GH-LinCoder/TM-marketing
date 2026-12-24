@@ -2,7 +2,7 @@
 
 > Turn an existing audience into an organisation, or build a new club, community, campaign or movement with membership, tasks, surveys, workflows and sovereign organisation instances.
 
-The system is categorised as an organisation operating system: a web-based system providing foundational organisational tools for new and growing groups, while each customer organisation runs on its own independent website and database. The system is currently under test, and applications for an independent system website are made via https://myorg.netlify.app.
+The system is categorised as an organisation operating system: a web-based system providing foundational organisational tools for new and growing groups, while each customer organisation runs on its own independent website and database. The system is currently under test, and applications for an independent system website are made via https://hqmy.org.
 
 ## Who It Is For
 - Creators, authors, singers, actors, commentators and others turning an audience or following into an action group, fan club, book club or course/membership hub
