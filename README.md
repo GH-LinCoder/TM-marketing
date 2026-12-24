@@ -1,7 +1,9 @@
 # TM-marketing
-SEO/LLM optimised site for TM. Static marketing for the project
+SEO/LLM optimised site for TM. Static marketing for the project. Live at https://createbuildrunmy.org
 
 The purpose is to publish a static site that contains details of the TM system separately from the deployed dashboards of the actual system.
+
+The deployed instance and place to sign-up for use or as a developer is https://hqmy.org
 
 The main reason is to that search engines can access the contents which are hidden behind permissions on the actual system. 
 
