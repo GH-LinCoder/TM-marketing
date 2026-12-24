@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gh-lincoder.github.io/TM-marketing/sitemap.xml
+Sitemap: https://createbuildrunmy.org/TM-marketing/sitemap.xml
